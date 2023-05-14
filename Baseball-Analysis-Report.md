@@ -71,7 +71,7 @@ The analysis was based on home_team_wins calculated by differentiating home_runs
 
 2. LINEAR REGRESSION MODEL , RANDOM FOREST , LOGISTIC , SVM.
 
-3.P-value , T-score.
+3. P-value , T-score.
 
 4.BRUTE FORCE.
 
@@ -80,6 +80,22 @@ The analysis was based on home_team_wins calculated by differentiating home_runs
 6.WEIGHTED UNWEIGHTED GRAPH.
 
 SQL Features help in analyzing , highest accuracy is gained from random forest which is 73.8 %.
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         home_team_wins   R-squared:                       0.734
+Model:                            OLS   Adj. R-squared:                  0.096
+Method:                 Least Squares   F-statistic:                     1.151
+Date:                Sun, 14 May 2023   Prob (F-statistic):              0.427
+Time:                        00:04:06   Log-Likelihood:                -1.5027
+No. Observations:                  35   AIC:                             53.01
+Df Residuals:                      10   BIC:                             91.89
+Df Model:                          24                                         
+Covariance Type:            nonrobust                              
+
+
+
+
 
 
 
