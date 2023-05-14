@@ -66,5 +66,21 @@ The analysis was based on home_team_wins calculated by differentiating home_runs
 
 3. Home_team_wins is my response.My analysis compares when home team wins over away team.I used away_runs,home_runs for response.
 
+ANALYSIS INCLUDES -
+
+1. CORRELATION OF PREDICTORS VS RESPONSE.
+
+2. LINEAR REGRESSION MODEL , RANDOM FOREST , LOGISTIC , SVM.
+
+3.P-value , T-score.
+
+4.BRUTE FORCE.
+
+5.MSD
+
+6.WEIGHTED UNWEIGHTED GRAPH.
+
+SQL Features help in analyzing , highest accuracy is gained from random forest which is 73.8 %.
+
 
 
