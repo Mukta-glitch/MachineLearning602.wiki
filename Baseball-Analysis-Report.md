@@ -66,7 +66,7 @@ The analysis was based on home_team_wins calculated by differentiating home_runs
 
 3. Home_team_wins is my response.My analysis compares when home team wins over away team.I used away_runs,home_runs for response.
 
-ANALYSIS INCLUDES -
+### ANALYSIS INCLUDES -
 
 1. CORRELATION OF PREDICTORS VS RESPONSE.
 
