@@ -94,7 +94,20 @@ Df Model:                          24
 Covariance Type:            nonrobust                              
 
 
+RESULT IMAGES- 
 
+CORRELATION MATRIX OF FEATURES WRT AWAY_WP-
+
+https://github.com/Mukta-glitch/MachineLearning602/blob/master/scripts/CORRELATION.PNG
+
+
+MEAN_OF_RESPONSE-
+
+https://github.com/Mukta-glitch/MachineLearning602/blob/master/scripts/Mean_of_response.PNG
+
+REGRESSION-
+
+https://github.com/Mukta-glitch/MachineLearning602/blob/master/scripts/Regression.PNG
 
 
 
